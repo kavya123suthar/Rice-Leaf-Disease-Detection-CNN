@@ -47,3 +47,19 @@ MobileNetV2 (Frozen)
 
 ## Limitations
 The dataset contains only 119 images. Further evaluation on a larger and more diverse dataset is necessary before real-world deployment.
+
+## Dataset Download
+
+The original rice leaf disease dataset ZIP file is not included in this GitHub repository because of its large file size.
+
+You can download the dataset directly using the official download link provided in the project problem statement document:
+
+**[Download Rice Leaf Disease Dataset (ZIP)](https://d3ilbtxij3aepc.cloudfront.net/projects/CDS-Capstone-Projects/PRCP-1001-RiceLeaf.zip)**
+
+After downloading, extract the ZIP file and place the dataset folder in the location specified in the notebook before running the code.
+
+The dataset contains three disease categories:
+- Bacterial leaf blight
+- Brown spot
+- Leaf smut
+
